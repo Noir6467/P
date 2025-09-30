@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script src="https://code.jquery.com/jquery-2.2.4.js" integrity=
+"sha256-iT6Q9iMJYuQiMWNd9lDyBUStIq/8PuOW33aOqmvFpqI=" crossorigin="anonymous"></script>
+<style>
+.highlight{
+    background-color: burlywood;
+}
+</style>
+<body>
+    <h1 id="title">Original title</h1>
+
+    <p id="textpara">This is some text</p>
+    <div id="htmlcontent"><strong>Bold text here</strong></div>
+
+    <input type="text" id="inputfield" value="default value">
+    <button id="updatebutton">update content</button>
+
+    <br><br>
+
+    <a  id="mylink" href="https://example.com">Go to example</a>
+
+     <br><br>
+
+     <input type="checkbox" id="checkbox">Check me!
+
+     <br><br>
+
+     <button id="toggleclassbutton">toggle highlight</button>
+
+     <script>
+        $(document).ready(function(){
+            // 1. .text()
+            $('#title').text('update title with .text()');
+
+            // 2. .html()
+            $('#htmlcontent').html('<em>This is italic text using .html ()</em>');
+
+            // 3. .val()
+            $('#inputfield').val('new input value using .val()');
+
+            //4. .addclass() and .removeclass() via button
+            $('#toggleclassbutton').click(function() {
+                $('#textpara').toggleClass('highlight');
+            });
+
+            //5 . .attr()
+            $('#mylink').attr('href', 'https://openai.com');
+        })
+     </script>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <button id="btn">Click to Hide</button>
+    <button id="btn1">Click to Show</button>
+    <button id="btn2">Click to Toggle</button>
+    <div id="box" style="width: 100px;height: 100px;background-color: crimson;"></div>
+    <br>
+    <button id="btn3">FadeOut</button>
+    <button id="btn4">FadeIn</button>
+    <button id="btn5">Click to Toggle</button>
+    <div id="box1" style="width: 100px;height: 100px;background-color: aqua;"></div>
+    <br>
+    <button id="btn6">SlideUp</button>
+    <button id="btn7">SlideDown</button>
+    <button id="btn8">SlideToggle</button>
+    <div id="box2" style="width: 100px;height: 100px;background-color: rgb(15, 115, 197);"></div>
+
+    <script>
+        $(document).ready(function () {
+            $("#btn").click(function () {
+                $("#box").hide(1000);
+            });
+
+            $("#btn1").click(function () {
+                $("#box").show(1000);
+            });
+
+            $("#btn2").click(function () {
+                $("#box").toggle(1000);
+            });
+
+            $("#btn3").click(function () {
+                $("#box1").fadeOut(1000);
+            });
+
+            $("#btn4").click(function () {
+                $("#box1").fadeIn(1000);
+            });
+
+            $("#btn5").click(function () {
+                $("#box1").toggle(1000);
+            });
+
+            $("#btn6").click(function () {
+                $("#box2").slideUp(1000);
+            });
+
+            $("#btn7").click(function () {
+                $("#box2").slideDown(1000);
+            });
+
+            $("#btn8").click(function () {
+                $("#box2").slideToggle(1000);
+            });
+
+
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+<style>
+    .highlight {
+        background-color: yellow;
+    }
+</style>
+
+<body>
+
+    <h1 id="title">Hading Highlight</h1>
+    <p class="info">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+    <p>Beatae consectetur eveniet error blanditiis saepe molestiae aliquam quos.</p>
+
+    <button id="btn_heading">Highlight Heading</button>
+    <button id="btn_pragraph">Highlight pragarph</button>
+    <button id="btn_pragraph1">Hide all pragarph</button>
+
+    <script>
+        $(document).ready(function() {
+
+            $("#btn_heading").click(function () {
+                $("#title").toggleClass("highlight");
+            });
+
+            $("#btn_pragraph").click(function () {
+                $(".info").toggleClass("highlight");
+            });
+
+            $("#btn_pragraph1").click(function () {
+                $("p").hide("");
+            });
+
+        })
+
+    </script>
+</body>
+
+</html>

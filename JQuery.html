@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery UI</title>
+    <!-- jQuery library -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- jQuery UI library -->
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <!-- jQuery UI CSS -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+</head>
+<!-- ======Datepicker====== -->
+
+<body>
+    <p>Date: <input type="text" id="date"></p>
+
+    <!-- ======Draggable====== -->
+    <div id="dragme" style="width: 100px;height: 100px;background-color: aqua;cursor: grabbing;"></div>
+
+    <!-- ======Accordion FAQ====== -->
+    <div id="faq">
+        <h3>What services do you offer?</h3>
+        <div>We provide web design, SEO and marketing.</div>
+        <h3>How can I contact you?</h3>
+        <div>You can use our form or call us anytime.</div>
+    </div>
+    <script>
+        $(function () {
+            $('#date').datepicker();
+            $('#faq').accordion();
+            $("#dragme").draggable();
+        });
+    </script>
+</body>
+
+</html>

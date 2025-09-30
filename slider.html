@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.css">
+
+</head>
+<style>
+    body {
+        font-family: Arial;
+        background-color: white;
+        padding: 40px;
+    }
+    .container{
+        width: 60%;
+        margin: auto;
+    }
+    #img_container {
+        width: 100%;
+        border-radius: 8px;
+        height: 300px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div id="img_container">
+            <div><img src="Images/venom.jpg" alt="Img"></div>
+            <div><img src="Images/naruto-digital-art-black-background-amoled-3440x1440-5056.png" alt="Img"></div>
+            <div><img src="Images/spoder mon.jpg" alt="Img"></div>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function(){
+
+            $("#img_container").slick({
+                dots: true,
+                infinite: true,
+                speed: 500,
+                slidersToShow: 1,
+                slidersTOScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 2000
+            });
+
+        });
+    </script>
+
+</body>
+</html>
